@@ -1,0 +1,8 @@
+node_modules
+.vscode
+build
+coverage
+.env
+/generated/prisma
+
+/src/generated/prisma
